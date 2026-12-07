@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+dataset/
+*.zip
+
+# Temporary files
+*.log
+.DS_Store
+
+# Python cache
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Keep screenshots and selected outputs
+!screenshots/
+!outputs/
